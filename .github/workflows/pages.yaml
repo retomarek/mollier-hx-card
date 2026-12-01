@@ -44,7 +44,7 @@ jobs:
       - name: Assemble _site
         run: node scripts/demo.mjs --no-build --no-serve --compass-dir compass
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
